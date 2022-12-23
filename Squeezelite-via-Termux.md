@@ -10,15 +10,20 @@ your Android handset.
 Squeezelite installation
 ------------------------
 
-1. Install termux app - either via F-Droid or Google play
-2. Within termux install squeezelite:
+1. Install termux app - either via F-Droid or Google Play
+2. Within termux, install squeezelite:
 ```
-apt-get update
-apt install squeezelite
+pkg update
+pkg install squeezelite
 ```
-3. Copy [tmux-sqzlite.sh](https://raw.githubusercontent.com/CDrummond/lms-material-app/master/files/tmux-sqzlite.sh)
+3. Within termux, allow other applications to run commands:
+```
+echo "allow-external-apps=true" >> ~/.termux/termux.properties
+```
+4. Copy [tmux-sqzlite.sh](https://raw.githubusercontent.com/CDrummond/lms-material-app/master/files/tmux-sqzlite.sh)
 into the `Download` folder of your handset
-4. Within termux move this script into the `home` folder:
+5. Grant termux permission to access Files/Storage
+6. Within termux move this script into the `home` folder:
 ```
 mv /sdcard/Download/tmux-sqzlite.sh .
 ```
