@@ -29,4 +29,4 @@ mv /sdcard/Download/tmux-sqzlite.sh .
 ```
 
 The `tmux-sqzlite.sh` script is used by this APK to start Squeezelite. Before
-starting a new instance in confirms that squeezelite is not already running.
+starting a new instance it confirms that squeezelite is not already running.
