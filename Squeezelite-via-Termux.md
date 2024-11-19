@@ -18,5 +18,9 @@ pkg install squeezelite
 ```
 3. Within Termux, allow other applications to run commands:
 ```
+echo "allow-external-apps=true" >> ~/.config/termux/termux.properties
+```
+...note, on previous termux versions this config file was in `~/.termux/` hence the old command was:
+```
 echo "allow-external-apps=true" >> ~/.termux/termux.properties
 ```
