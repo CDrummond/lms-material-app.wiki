@@ -10,17 +10,14 @@ your Android handset.
 Squeezelite installation
 ------------------------
 
-1. Install Termux app - either via F-Droid or Google Play
+1. Install Termux app - from via F-Droid, as its been reported that starting
+Squeezelite from this app fails with the Google Play version (see  https://forums.slimdevices.com/forum/user-forums/3rd-party-software/106269-announce-material-skin?p=1735603#post1735603)
 2. Within Termux, install Squeezelite:
 ```
 pkg update
 pkg install squeezelite
 ```
 3. Within Termux, allow other applications to run commands:
-```
-echo "allow-external-apps=true" >> ~/.config/termux/termux.properties
-```
-...note, on previous termux versions this config file was in `~/.termux/` hence the old command was:
 ```
 echo "allow-external-apps=true" >> ~/.termux/termux.properties
 ```
