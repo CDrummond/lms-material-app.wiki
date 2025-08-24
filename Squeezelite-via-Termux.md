@@ -1,3 +1,7 @@
+**DEPRECATED** As a native [Squeezelite for Android](https://github.com/CDrummond/squeezelite) exists, support for launching Squeezelite via Termux has been removed.
+
+---
+
 [Termux](https://termux.dev/en/) is an Android terminal emulator and Linux
 environment app that works directly with no rooting or setup required. A
 minimal base system is installed automatically - additional packages are
